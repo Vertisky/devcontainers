@@ -1,0 +1,14 @@
+git
+zsh-autosuggestions
+asdf
+vscode
+colorize
+docker
+docker-compose
+direnv
+colored-man-pages
+doctl
+gcloud
+git
+git-auto-fetch
+history

@@ -1,0 +1,42 @@
+distros:
+  repo: vertisky/devcontainer
+  ubuntu:
+    versions:
+      - 18.04
+      - 20.04
+      - 22.04
+      - 24.04
+  alpine:
+    versions:
+      - 3.14
+      - 3.15
+      - 3.16
+      - 3.17
+    tools:
+      - name: go
+        versions:
+          - 1.20
+          - 1.21
+          - 1.22
+  debian:
+    versions:
+      - 9
+      - 10
+      - 11
+    tools:
+      - name: go
+        versions:
+          - 1.20
+          - 1.21
+          - 1.22
+tools:
+  - name: go
+    versions:
+      - 1.20
+      - 1.21
+      - 1.22
+    bases:
+      - ubuntu
+      - ubuntu-kube
+      - alpine
+      - debian
